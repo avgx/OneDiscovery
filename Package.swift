@@ -20,7 +20,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/avgx/DebugThings.git", from: "2.0.0"),
+        .package(url: "https://github.com/avgx/DebugThings.git", "2.0.0"..<"4.0.0"),
     ],
     targets: [
         .target(
